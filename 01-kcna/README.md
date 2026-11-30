@@ -2,7 +2,7 @@
 
 - **Format:** online, proctored (PSI), multiple-choice, **90 min**. About 60 questions; 75% to pass. One free retake.
 - **Valid:** 2 years.
-- **Target exam date:** **Sat Dec 5, 2026** (backup: Sat Dec 12)
+- **Exam booked:** **Sat Dec 12, 2026, 8:00 AM PT** (online proctored)
 - **Status:** 🟡 studying
 
 ## Curriculum (official weights)
@@ -65,21 +65,21 @@ Source: [LF KCNA page](https://training.linuxfoundation.org/certification/kubern
 
 **Not needed for KCNA:** killer.sh (that's for the hands-on exams), a local cluster, paid courses beyond one practice-test set.
 
-## Study plan (about 5 hours total)
+## Study plan (about 5–6 hours total)
 | Day | Time | Focus |
 |---|---|---|
-| Sun Nov 29 | 1 h | Curriculum + checklist above; mark weak spots. Buy or choose a practice-test set |
-| Tue Dec 1 | 1 h | Cloud Native Architecture: CNCF Glossary + Landscape (projects and maturity levels), open standards, observability, autoscaling |
-| Wed Dec 2 | 1 h | K8s docs on the weak spots: GitOps/Helm, Gateway API, CSI, service mesh, Pod Security Standards |
-| Thu Dec 3 | 1 h | Practice test #1. Review every wrong answer |
-| Fri Dec 4 | 30 min | Practice test #2 (aim for 85%+). PSI system check. Rest |
-| **Sat Dec 5** | 90 min | **Exam** |
+| Sun Nov 29 – Wed Dec 2 | 1 h | Curriculum + checklist above; mark weak spots. Choose a practice-test set |
+| Thu Dec 3 – Sun Dec 6 | 2 h | Cloud Native Architecture: CNCF Glossary + Landscape (projects and maturity levels), open standards, observability, autoscaling |
+| Dec 7–11 (travel week) | 30 min/day, light | K8s docs on weak spots: GitOps/Helm, Gateway API, CSI, service mesh, Pod Security Standards. Flashcards on the flight |
+| Thu Dec 10 | 1 h | Practice test #1. Review every wrong answer |
+| Fri Dec 11 (evening, back home) | 30 min | Practice test #2 (aim for 85%+). PSI system check. Sleep early |
+| **Sat Dec 12, 8:00 AM** | 90 min | **Exam** |
 
 ## Exam-day checklist
 - [ ] Use a personal laptop (corporate-managed laptops often block the PSI browser); install and test the PSI Secure Browser the day before
 - [ ] Government photo ID (passport)
 - [ ] Clean desk, closed door, no second monitor, phone out of reach
-- [ ] Log in 15 min early (check-in includes a room scan)
+- [ ] Log in 15 min early, at 7:45 AM (check-in includes a room scan)
 - [ ] Flag hard questions and come back later; 90 sec per question is plenty
 
 ## Practice log

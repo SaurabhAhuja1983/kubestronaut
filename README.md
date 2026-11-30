@@ -5,7 +5,7 @@ My study notes, plans and resources for all 17 exams needed for **Golden Kubestr
 ## Progress
 | # | Exam | Name | Format | Target | Status |
 |---|---|---|---|---|---|
-| 1 | [KCNA](01-kcna/) | Kubernetes and Cloud Native Associate | MCQ | Dec 2026 | 🟡 studying |
+| 1 | [KCNA](01-kcna/) | Kubernetes and Cloud Native Associate | MCQ | Dec 12, 2026 | 📅 booked |
 | 2 | [KCSA](02-kcsa/) | Kubernetes and Cloud Native Security Associate | MCQ | Dec 2026 | ⏳ |
 | 3 | [CKA](03-cka/) | Certified Kubernetes Administrator | Hands-on | Jan 2027 | ⏳ |
 | 4 | [CKAD](04-ckad/) | Certified Kubernetes Application Developer | Hands-on | Jan 2027 | ⏳ |
